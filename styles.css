@@ -108,8 +108,8 @@ h6 {
 }
 
 #profile-text {
-	margin:2em;
-	letter-spacing: 1.5px;
+	margin: 1em 0.5em;
+	letter-spacing: 1px;
 }
 
 .logo-edit {
@@ -143,4 +143,36 @@ h6 {
 
 #work_exp li {
 	font-size: 0.8em;
+}
+
+#export-pdf {
+	position: fixed;
+	right: 1.5em;
+	bottom: 1.5em;
+	z-index: 1000;
+	padding: 0.6em 1.2em;
+	border: 1px solid #343a40;
+	border-radius: 4px;
+	background-color: #343a40;
+	color: white;
+	font-family: 'Raleway', sans-serif;
+	letter-spacing: 1px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	cursor: pointer;
+}
+
+#export-pdf:hover {
+	background-color: white;
+	color: #343a40;
+}
+
+#export-pdf:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+@media print {
+	#export-pdf {
+		display: none;
+	}
 }
